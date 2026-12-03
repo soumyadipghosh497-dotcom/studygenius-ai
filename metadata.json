@@ -1,0 +1,6 @@
+{
+  "name": "StudyGenius AI",
+  "description": "AI-powered academic learning workspace where students ask subject questions, generate structured exam notes, practice interactive MCQs, simplify complex topics, and build quick revision sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
